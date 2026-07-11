@@ -22,24 +22,28 @@ body {
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 20px;
+    border: none;
 }
 .a2 {
     background: rgb(24,119,242);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .a3 {
     background: rgb(255,0,0);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 2px;
+    border: none;
 }
 .a4 {
     background: linear-gradient(135deg,#ffa500,#eb306e);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 8px;
+    border: none;
 
 }
 .b1 {
@@ -47,94 +51,110 @@ body {
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 20px;
+    border: none;
 }   
 .b2 {
     background: rgb(71, 70, 70);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .b3 {
     background: rgb(24,119,242);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .c1 {
     background: rgb(106, 81, 219);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .c2 {
     background: rgb(116, 233, 161);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .c3 {
     background: rgb(0, 0, 0);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .c4 {
     background: rgb(145, 97, 2);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .d1 {
     background: rgb(255,0,0);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .d2 {
     background: rgb(74, 1, 77);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .d3 {
     background: rgb(24,119,242);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .e1 {
     background: rgb(24,119,242);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 15px;
+    border: none;
 }
 .e2 {
     background: rgb(255,255,255);
     color: rgb(37, 37, 37);
     padding: 16px;
     border-radius: 6px;
+    border: none;
 }
 .f1 {
     background: rgb(24,119,242);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 2px;
+    border: none;
 }
 .f2 {
     background: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .f3 {
     background: rgb(226, 52, 90);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 12px;
+    border: none;
 }
 .g1 {
     background: rgb(255,0,0);
     color: rgb(255,255,255);
     padding: 16px;
     border-radius: 20px;
+    border: none;
 }

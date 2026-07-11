@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: black;
+    padding: 24px;
+    font-family: sans-serif;
+}
+.bount {
+    color: blue;
+}
+.card {
+    border:1px solid rgb(54, 54, 54);
+    border-radius: 12px;
+    width: 600px;
+    padding: 16px;
+    color: rgb(120, 126, 129);
+    background: rgb(22,24,28);
+    font-size: 15px;
+    font-weight: normal;
+}
+.panel {
+    background: rgb(22,24,28);
+    border:1px solid rgb(47,51,54);
+    border-radius: 12px;
+    width: 565px;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: normal;
+}
+.c1 {
+    color: rgb(231,233,234);
+    font-size: 24px;
+    font-weight: 800;
+    font: bold;
+    margin-left: 32%;
+}
+.c2 {
+    margin-left: 27%;
+}
+.a1 {
+    background: rgb(29,155,240);
+    color: (255,255,255);
+    border: none;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 16px;
+    margin-left: 30%;
+}
+.a2 {
+    background: rgb(22,24,28);
+    border: 1px solid rgb(29,155,240);
+    color: rgb(29,155,240);
+    border-radius: 40px;
+    padding: 16px;
+    margin-left: 5%;
+}
