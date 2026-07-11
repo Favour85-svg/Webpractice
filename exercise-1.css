@@ -10,13 +10,8 @@ body {
 .bount {
     color: blue;
 }
-.card {
-
-    border:1px solid rgb(54, 54, 54);
-    border-radius: 12px;
-    width: 600px;
-    padding: 16px;
-}
+padding: 16px;
+   border-radius: 12px;
 .card-dem {
     color: rgb(231, 233, 234);
     background: #17171a;
