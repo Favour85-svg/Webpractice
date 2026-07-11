@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    padding: 24px;
+    background-color: rgb(5, 5, 5);
+    font-family: sans-serif;
+    width: 600px;
+}
+.bount {
+    color: blue;
+}
+.card {
+    border-radius: var(--radius);
+    border:1px solid rgb(54, 54, 54);
+    border-radius: 12px;
+    width: 600px;
+    padding: 16px;
+}
+.card-dem {
+    color: rgb(231, 233, 234);
+    background: #17171a;
+}
+.count {
+    font-size: 20px;
+    color: rgb(231, 233, 234);
+    font-weight: 800;   
+
+}
+.fount {
+    color: rgba(113, 118, 123);
+    font-size: 18px;
+    font-weight: normal;
+}   
