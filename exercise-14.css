@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: black;
+    padding: 24px;
+    font-family: sans-serif;
+}
+.bount {
+    color: blue;
+}
+.card {
+    border:1px solid rgb(54, 54, 54);
+    border-radius: 12px;
+    width: 600px;
+    padding: 16px;
+    color: rgb(231, 233, 234);
+    background: #17171a;
+    font-size: 15px;
+    font-weight: normal;
+}
+.cont {
+
+    width: 48%;
+    border-radius: 12px;
+}
+.c1 {
+    background: rgb(255,255,255);
+    color: rgb(15,20,25);
+    border-radius: 10px;
+    padding: 16px;
+    width: 300px;
+}
+.c2 {
+    background: rgb(31, 31, 31);
+    color: rgb(231, 233, 234);
+    border-radius: 10px;
+    padding: 16px;
+    width: 300px;
+}
