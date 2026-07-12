@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: black;
+    padding: 24px;
+    font-family: sans-serif;
+}
+.bount {
+    color: blue;
+}
+.card {
+    border:1px solid rgb(54, 54, 54);
+    border-radius: 12px;
+    width: 600px;
+    padding: 16px;
+    background: #17171a;
+    font-size: 15px;
+}
+.card-head {
+    color: rgb(231, 233, 234);
+    font-size: 28px;
+    font-weight: 800;
+
+}
+.txt {
+    color: rgb(231, 233, 234);
+    font-size: 17px;
+    line-height: 1.5;
+}
+.hire {
+    background: rgb(29,155,240);
+    color: rgb(255,255,255);
+    padding: 12px 24px;
+    border-radius: 20px;
+    border: none;
+}
+.view {
+    color: rgb(29,155,240);
+    background: transparent;
+    border: rgb(29,155,240);
+    padding: 12px 24px;
+    border-radius: 20px;
+    border: 1px solid rgb(29,155,240);
+}
+.phone {
+    background: rgb(249,24,128);
+    color: rgb(255,255,255);
+    padding: 12px 24px;
+    border-radius: 20px;
+    border: none;
+}
+.col {
+    columns: rgb(29,155,240);
+    font-weight: 500;
+    hover: underline;
+    
+}

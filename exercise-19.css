@@ -12,8 +12,8 @@ body {
 .card {
     border:1px solid rgb(54, 54, 54);
     border-radius: 12px;
-    width: 800px;
-    padding: 16px;
+    width: 1000px;
+    padding: 0px;
     color: rgb(231, 233, 234);
     background: #17171a;
     font-size: 15px;
