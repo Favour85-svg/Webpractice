@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: black;
+    padding: 24px;
+    font-family: sans-serif;
+}
+.bount {
+    color: blue;
+}
+.card {
+    border:1px solid rgb(47, 51, 54);
+    border-radius: 12px;
+    width: 600px;
+    padding: 16px;
+    color: rgb(231, 233, 234);
+    background:rgb(22,24,28);
+    font-size: 15px;
+    font-weight: normal;
+}
+.b1 {
+    font-size: 17px;
+    font-weight: 800;
+}
+.p3 {
+    color: blue;
+}
