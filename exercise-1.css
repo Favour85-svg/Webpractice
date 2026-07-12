@@ -10,11 +10,12 @@ body {
 .bount {
     color: blue;
 }
-   padding: 16px;
-   border-radius: 12px;
 .card-dem {
     color: rgb(231, 233, 234);
     background: #17171a;
+    padding: 16px;
+    border-radius: 12px;
+    width: 600px;
 }
 .count {
     font-size: 20px;
